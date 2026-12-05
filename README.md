@@ -1,6 +1,6 @@
 # Hi, I'm Wesley Fitzgerald 👋
 
-I build and run my brands with a team of 40+ AI agents built on **Grok Bot**.
+Real estate investor. I build and run my brands with a team of 40+ AI agents built on **Grok Bot**.
 
 ### What I'm building
 - 🧢 **[Flavor Park](https://flavorpark.com)** + [iamflavorpark.com](https://iamflavorpark.com): streetwear brand. Paris roots. Los Angeles soul.
