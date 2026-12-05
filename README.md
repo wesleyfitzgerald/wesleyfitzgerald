@@ -1,0 +1,16 @@
+# Hi, I'm Wesley Fitzgerald 👋
+
+Entrepreneur in the South Bay of Los Angeles. I build and run several businesses (clothing brands, resale, real estate and film) with a team of 40+ AI agents built on **Grok Bot**.
+
+### What I'm building
+- 🧢 **[Flavor Park](https://flavorpark.com)**: streetwear brand. Paris roots. Los Angeles soul.
+- 👕 **[House of Trends](https://houseoftrends.net)**: clothing brand and eBay resale store
+- 🛍️ **[Ideal Apparel](https://idealapparel.com)**: online clothing shop
+- 🏢 **Apartment buildings**: I own and manage multifamily property in the South Bay
+- 🎬 **Paperboy Productions**: film and production company
+
+### Building with Grok
+My bots handle bookkeeping and a private ERP, eBay listings and cross-listing, leasing, paid ads, SEO, shipping, and sites built and deployed to Shopify and Netlify, all on daily routines.
+
+### Find me
+- X: [@paperboyprods](https://x.com/paperboyprods)
