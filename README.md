@@ -10,7 +10,7 @@ Entrepreneur in the South Bay of Los Angeles. I build and run several businesses
 - 🎬 **Paperboy Productions**: film and production company
 
 ### Building with Grok
-My bots handle bookkeeping and a private ERP, eBay listings and cross-listing, leasing, paid ads, SEO, shipping, and sites built and deployed to Shopify and Netlify, all on daily routines.
+My bots handle bookkeeping and a private ERP, Marketplace listings and cross-listing, leasing, paid ads, SEO, shipping, and sites built and deployed to Shopify and Netlify, all on daily routines.
 
 ### Find me
 - X: [@paperboyprods](https://x.com/paperboyprods)
