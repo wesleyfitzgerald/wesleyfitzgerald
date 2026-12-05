@@ -7,7 +7,7 @@ Entrepreneur in the South Bay of Los Angeles. I build and run several businesses
 - 👕 **[House of Trends](https://houseoftrends.net)**: clothing brand and marketplace resale store
 - 🛍️ **[Ideal Apparel](https://idealapparel.com)**: online clothing distributor
 - 🏢 **Apartment buildings**: I own and manage multifamily property in the South Bay
-- 🎬 **Paperboy Productions**: film and production company
+- 🎬 **Paperboy Productions**: film development and production company
 
 ### Building with Grok
 My bots handle bookkeeping and a private ERP, Marketplace listings and cross-listing, leasing, paid ads, SEO, shipping, and sites built and deployed to Shopify and Netlify, all on daily routines.
