@@ -3,7 +3,7 @@
 Entrepreneur in the South Bay of Los Angeles. I build and run several businesses (clothing brands, resale, real estate and film) with a team of 40+ AI agents built on **Grok Bot**.
 
 ### What I'm building
-- 🧢 **[Flavor Park](https://flavorpark.com)**: streetwear brand. Paris roots. Los Angeles soul.
+- 🧢 **[Flavor Park](https://flavorpark.com)** + [iamflavorpark.com](https://iamflavorpark.com): streetwear brand. Paris roots. Los Angeles soul.
 - 👕 **[House of Trends](https://houseoftrends.net)**: clothing brand and marketplace resale store
 - 🛍️ **[Ideal Apparel](https://idealapparel.com)**: online clothing distributor
 - 👟 **[Shoemageddon](https://shoemageddon.com)**: new brand, coming soon
