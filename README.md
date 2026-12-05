@@ -6,6 +6,8 @@ Entrepreneur in the South Bay of Los Angeles. I build and run several businesses
 - 🧢 **[Flavor Park](https://flavorpark.com)**: streetwear brand. Paris roots. Los Angeles soul.
 - 👕 **[House of Trends](https://houseoftrends.net)**: clothing brand and marketplace resale store
 - 🛍️ **[Ideal Apparel](https://idealapparel.com)**: online clothing distributor
+- 👟 **[Shoemageddon](https://shoemageddon.com)**: new brand, coming soon
+- 👕 **[The Classic Tee](https://classicteebox.com)**: licensed t-shirt shop, coming soon
 - 🏢 **Apartment buildings**: I own and manage multifamily property in the South Bay
 - 🎬 **Paperboy Productions**: film development and production company
 
